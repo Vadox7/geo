@@ -1,5 +1,5 @@
 # App info
 
-**Nazwa projektu:** Geo Journal App 
+**Nazwa projektu:** Geo Journal Mobile
 **Technologia:** Flutter  
 **Numer indeksu:** 137584
